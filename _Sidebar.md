@@ -1,5 +1,5 @@
 # English tutorial
-[О програме](About)
+[Сhange book font](https://github.com/foobnix/LibreraReader/wiki/change-book-font)
 
 # Учебник
-[Стариница](стариница)
+[Страница](https://github.com/foobnix/LibreraReader/wiki/About)
