@@ -2,4 +2,4 @@
 [Changing the font of a book](https://github.com/foobnix/LibreraReader/wiki/Changing-the-font-of-a-book)
 
 ### Часто задаваемые вопросы
-[Страница](https://github.com/foobnix/LibreraReader/wiki/About)
+[Настройка шрифта книги](https://github.com/foobnix/LibreraReader/wiki/Настройка_шрифта_книги)
